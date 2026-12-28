@@ -1,15 +1,11 @@
-Nemmet 15S Engine
+# Nemmet 15S Engine | SolidWorks CAD Assembly
 
-Project Overview
-Fourth-year aerospace engineering CAD project involving component modelling and assembly of the Nemmet 15S engine using SolidWorks.
+## Project Overview
+3D component modelling and assembly of the Nemmet 15S engine using SolidWorks.
 
-Project Contents
-- Individual component models
-- Complete engine assembly
-- Engineering drawings
+## Software
+SolidWorks
 
-Software
-- SolidWorks
-
-Academic Background
-BEng (Hons) Aerospace Engineering | SETU Carlow
+## Academic Context
+**Module:** Aerodynamics and Computational Analysis  
+**Year:** Year 4 (2026–2027)
